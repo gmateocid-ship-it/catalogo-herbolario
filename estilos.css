@@ -1,0 +1,796 @@
+
+/* =====================================
+   CATÁLOGO DIGITAL DE HERBOLARIA MAZAHUA
+   ===================================== */
+
+/* COLORES DEL PROYECTO */
+:root {
+    --verde: #355E3B;
+    --verde-claro: #A8B89A;
+    --beige: #D8C6A5;
+    --crema: #F5F0E6;
+    --cafe: #8B5E3C;
+    --texto: #344334;
+    --blanco: #FFFFFF;
+}
+
+/* CONFIGURACIÓN GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Times New Roman", serif;
+    background-color: var(--crema);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+/* =====================================
+   ENCABEZADO SUPERIOR
+   ===================================== */
+
+.encabezado {
+    width: 100%;
+    min-height: 240px;
+    background-color: var(--verde);
+    color: var(--blanco);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 35px 25px;
+    border-bottom: 5px solid var(--beige);
+}
+
+.encabezado-contenido {
+    max-width: 1200px;
+}
+
+.encabezado h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    line-height: 1.3;
+    text-transform: uppercase;
+}
+
+.encabezado p {
+    font-size: 18px;
+    color: var(--crema);
+}
+
+.subtitulo {
+    color: #C4A484;
+    font-style: italic;
+}
+
+/* =====================================
+   DIVISIÓN PRINCIPAL DE LA PÁGINA
+   ===================================== */
+
+.distribucion {
+    display: flex;
+    align-items: stretch;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* =====================================
+   MENÚ LATERAL IZQUIERDO
+   ===================================== */
+
+.barra-lateral {
+    width: 290px;
+    min-width: 250px;
+    background-color: var(--verde-claro);
+    padding: 25px 20px;
+    border-right: 5px solid var(--beige);
+    flex-shrink: 0;
+}
+
+.barra-lateral h2 {
+    font-size: 24px;
+    color: var(--verde);
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid var(--beige);
+}
+
+.menu ul {
+    list-style: none;
+}
+
+.menu > ul > li {
+    margin: 12px 0;
+}
+
+.menu a {
+    display: block;
+    color: var(--texto);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 5px 8px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: var(--verde);
+    color: var(--blanco);
+    padding-left: 15px;
+}
+
+/* SUBMENÚS */
+
+.submenu {
+    position: relative;
+}
+
+.submenu-contenido {
+    display: none;
+    padding-left: 18px;
+    margin-top: 5px;
+}
+
+.submenu-contenido a {
+    font-size: 15px;
+    font-weight: normal;
+}
+
+.submenu:hover > .submenu-contenido,
+.submenu:focus-within > .submenu-contenido {
+    display: block;
+}
+
+/* =====================================
+   CONTENIDO DERECHO
+   ===================================== */
+
+.contenido-principal {
+    flex: 1;
+    min-width: 0;
+    background-color: var(--crema);
+    overflow: hidden;
+}
+
+/* =====================================
+   PORTADA
+   ===================================== */
+
+.hero {
+    min-height: 300px;
+    padding: 60px 35px;
+    background:
+        linear-gradient(rgba(53, 94, 59, 0.82), rgba(53, 94, 59, 0.82)),
+        url("../img/plantas.jpg");
+
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    color: var(--blanco);
+}
+
+.hero-contenido {
+    max-width: 750px;
+}
+
+.etiqueta {
+    display: inline-block;
+    background-color: var(--beige);
+    color: var(--texto);
+    padding: 6px 15px;
+    border-radius: 20px;
+    margin-bottom: 15px;
+    font-size: 14px;
+}
+
+.hero h2 {
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* BOTONES */
+
+.boton {
+    display: inline-block;
+    padding: 12px 22px;
+    background-color: var(--beige);
+    color: var(--texto);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: var(--verde-claro);
+    transform: translateY(-3px);
+}
+
+/* =====================================
+   SECCIONES GENERALES
+   ===================================== */
+
+.seccion {
+    padding: 45px 30px;
+    border-bottom: 2px solid var(--beige);
+}
+
+.seccion-titulo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.subtitulo {
+    color: var(--cafe);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 14px;
+}
+
+.seccion-titulo h2 {
+    color: var(--verde);
+    font-size: 30px;
+    margin: 8px 0;
+}
+
+.seccion-titulo p {
+    margin-top: 8px;
+}
+
+.texto-centro {
+    text-align: center;
+    max-width: 850px;
+    margin: auto;
+    font-size: 18px;
+}
+
+/* =====================================
+   BUSCADOR Y FILTROS
+   ===================================== */
+
+.controles {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.controles input,
+.controles select {
+    padding: 12px;
+    border: 2px solid var(--verde-claro);
+    border-radius: 6px;
+    background-color: var(--blanco);
+    color: var(--texto);
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.controles input {
+    width: 280px;
+    max-width: 100%;
+}
+
+.controles select {
+    cursor: pointer;
+}
+
+/* =====================================
+   TARJETAS DE PLANTAS
+   ===================================== */
+
+.tarjetas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.planta {
+    background-color: var(--blanco);
+    border: 2px solid var(--beige);
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.10);
+    transition: 0.3s;
+}
+
+.planta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 16px rgba(0, 0, 0, 0.15);
+}
+
+.planta[hidden],
+#sin-resultados[hidden] {
+    display: none;
+}
+
+.planta-imagen {
+    height: 160px;
+    background-color: var(--verde-claro);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--verde);
+}
+
+.planta-imagen span {
+    font-size: 65px;
+}
+
+.planta-imagen small {
+    font-size: 12px;
+}
+
+.planta-contenido {
+    padding: 20px;
+}
+
+.categoria {
+    display: inline-block;
+    background-color: var(--verde-claro);
+    color: var(--verde);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.planta h3 {
+    color: var(--verde);
+    font-size: 23px;
+    margin: 10px 0 3px;
+}
+
+.nombre-cientifico {
+    color: var(--cafe);
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.planta-contenido > p:not(.nombre-cientifico) {
+    font-size: 15px;
+}
+
+/* =====================================
+   FICHAS DESPLEGABLES
+   ===================================== */
+
+details {
+    margin-top: 15px;
+    border-top: 1px solid var(--beige);
+    padding-top: 12px;
+}
+
+summary {
+    cursor: pointer;
+    color: var(--verde);
+    font-weight: bold;
+    font-size: 16px;
+}
+
+summary:hover {
+    color: var(--cafe);
+}
+
+.ficha {
+    padding: 12px 0;
+}
+
+.ficha p {
+    margin-bottom: 10px;
+    font-size: 14px;
+    text-align: justify;
+}
+
+.advertencia {
+    background-color: var(--crema);
+    border-left: 4px solid var(--cafe);
+    padding: 10px;
+    border-radius: 4px;
+}
+
+/* NOTA DEL CATÁLOGO */
+
+.nota {
+    margin-top: 25px;
+    padding: 18px;
+    background-color: var(--beige);
+    border-radius: 6px;
+    text-align: justify;
+    font-size: 14px;
+}
+
+.sin-resultados {
+    text-align: center;
+    margin: 25px;
+    color: var(--cafe);
+    font-weight: bold;
+}
+
+
+
+/* FICHA COMPARATIVA RÁPIDA */
+
+.ficha-comparativa {
+    margin-top: 20px;
+    background-color: #F5F0E6;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid #A8B89A;
+}
+
+.ficha-comparativa summary {
+    background-color: #355E3B;
+    color: #F5F0E6;
+    padding: 18px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+.ficha-comparativa summary:hover {
+    background-color: #8B5E3C;
+}
+
+.comparativa-contenido {
+    padding: 20px;
+}
+
+.comparativa-contenido h3 {
+    color: #355E3B;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.comparativa-contenido p {
+    color: #344334;
+    text-align: justify;
+    line-height: 1.6;
+}
+
+.tabla-scroll {
+    width: 100%;
+    overflow-x: auto;
+    margin-top: 20px;
+}
+
+.tabla-comparativa {
+    width: 100%;
+    min-width: 750px;
+    border-collapse: collapse;
+    font-size: 14px;
+    color: #344334;
+}
+
+.tabla-comparativa th {
+    background-color: #355E3B;
+    color: #FFFFFF;
+    padding: 13px 10px;
+    text-align: left;
+}
+
+.tabla-comparativa td {
+    padding: 12px 10px;
+    border-bottom: 1px solid #D8C6A5;
+}
+
+.tabla-comparativa tr:nth-child(even) {
+    background-color: #E9E5D8;
+}
+
+.tabla-comparativa tr:hover {
+    background-color: #D8C6A5;
+}
+
+.nota-comparativa {
+    margin-top: 18px;
+    font-size: 13px;
+    color: #8B5E3C;
+    font-style: italic;
+}
+
+/* =====================================
+   SABERES TRADICIONALES
+   ===================================== */
+
+.saberes-contenido {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: center;
+}
+
+.saberes-contenido h3 {
+    color: var(--verde);
+    margin-bottom: 12px;
+}
+
+.saberes-contenido blockquote {
+    background-color: var(--beige);
+    border-left: 5px solid var(--verde);
+    padding: 25px;
+    font-size: 20px;
+    font-style: italic;
+    border-radius: 5px;
+}
+
+/* =====================================
+   IMPORTANCIA CULTURAL
+   ===================================== */
+
+.importancia-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.importancia-grid div {
+    text-align: center;
+    padding: 25px 15px;
+    background-color: var(--blanco);
+    border: 2px solid var(--beige);
+    border-radius: 8px;
+}
+
+.importancia-grid span {
+    font-size: 40px;
+}
+
+.importancia-grid h3 {
+    color: var(--verde);
+    margin: 10px 0;
+}
+
+/* =====================================
+   GALERÍA
+   ===================================== */
+
+.galeria-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.galeria-grid div {
+    min-height: 150px;
+    background-color: var(--verde-claro);
+    color: var(--verde);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 8px;
+    font-size: 45px;
+}
+
+.galeria-grid span {
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+/* =====================================
+   FUENTES
+   ===================================== */
+
+.lista-fuentes {
+    padding-left: 25px;
+}
+
+.lista-fuentes li {
+    margin-bottom: 12px;
+}
+
+.lista-fuentes a {
+    color: var(--verde);
+    font-weight: bold;
+}
+
+.lista-fuentes a:hover {
+    color: var(--cafe);
+}
+
+/* =====================================
+   CONTACTO
+   ===================================== */
+
+.contacto {
+    text-align: center;
+}
+
+/* =====================================
+   PIE DE PÁGINA
+   ===================================== */
+
+.footer {
+    background-color: var(--verde);
+    color: var(--blanco);
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.footer h2 {
+    margin-bottom: 8px;
+}
+
+.footer small {
+    display: block;
+    margin-top: 12px;
+    color: var(--beige);
+}
+
+/* =====================================
+   DISEÑO RESPONSIVO PARA CELULARES
+   ===================================== */
+
+@media (max-width: 800px) {
+
+    .encabezado {
+        min-height: 190px;
+        padding: 25px 15px;
+    }
+
+    .encabezado h1 {
+        font-size: 23px;
+    }
+
+    .encabezado p {
+        font-size: 15px;
+    }
+
+    .distribucion {
+        flex-direction: column;
+    }
+
+    .barra-lateral {
+        width: 100%;
+        min-width: 0;
+        border-right: none;
+        border-bottom: 5px solid var(--beige);
+        padding: 18px;
+    }
+
+    .barra-lateral h2 {
+        font-size: 21px;
+    }
+
+    .menu > ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .menu > ul > li {
+        margin: 3px;
+    }
+
+    .menu a {
+        font-size: 15px;
+    }
+
+    .submenu-contenido {
+        background-color: var(--verde-claro);
+        padding-left: 10px;
+    }
+
+    .hero {
+        min-height: 250px;
+        padding: 35px 20px;
+    }
+
+    .hero h2 {
+        font-size: 26px;
+    }
+
+    .seccion {
+        padding: 30px 18px;
+    }
+
+    .seccion-titulo h2 {
+        font-size: 25px;
+    }
+
+    .saberes-contenido {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 450px) {
+
+    .encabezado h1 {
+        font-size: 20px;
+    }
+
+    .tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .controles {
+        flex-direction: column;
+    }
+
+    .controles input,
+    .controles select {
+        width: 100%;
+    }
+}
+
+/* LOGO DEL ENCABEZADO */
+
+.logo-encabezado {
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+}
+
+/* Ajuste para celulares */
+
+@media (max-width: 650px) {
+    .logo-encabezado {
+        width: 95px;
+        height: 95px;
+    }
+}
+
+.planta-imagen {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+
+/* Sección de comentarios */
+.comentarios {
+    text-align: center;
+}
+
+.comentarios-contenedor {
+    max-width: 750px;
+    margin: 25px auto;
+    padding: 15px;
+    background-color: #F5F0E6;
+    border: 2px solid #A8B89A;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(53, 94, 59, 0.15);
+}
+
+.comentarios-contenedor iframe {
+    width: 100%;
+    border: none;
+    border-radius: 10px;
+}
+
+.aviso-comentarios {
+    color: #8B5E3C;
+    font-size: 14px;
+    font-style: italic;
+}
+
+.imagen-ajustada {
+    width: 100;
+    max-width: 600px;
+    height: auto;
+}

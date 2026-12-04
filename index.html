@@ -1,0 +1,724 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catálogo Digital de Herbolaria Mazahua</title>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="encabezado">
+  <div class="encabezado-contenido">
+
+    <img src="logo.jpeg"
+    alt="logo herbolaria"
+    class="logo-encabezado">
+    <h1>CATÁLOGO DIGITAL DE HERBOLARIA MAZAHUA EN SAN FELIPE DEL PROGRESO</h1>
+    <h2 class="subtitulo"> Xiskjuama digital e pjiño yeche a jñatrjo in Ñiñi Lipe</h2>
+    <p>Mantengamos viva la cultura de nuestro pequeño pueblo mágico con la sabiduría ancestral de nuestras plantas medicinales, San Felipe del Progreso</p>
+  </div>
+</header>
+
+<div class="distribucion">
+
+  <aside class="barra-lateral">
+    <h2>MENÚ</h2>
+    <nav class="menu" aria-label="Navegación principal">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li class="submenu">
+          <a href="#catalogo">Herbolario</a>
+          <ul class="submenu-contenido">
+            <li><a href="#catalogo">Todas las plantas</a></li>
+            <li><a href="#catalogo" data-categoria="aromaticas">Por categoría: aromáticas</a></li>
+            <li><a href="#catalogo" data-categoria="tradicionales">Por categoría: tradicionales</a></li>
+          </ul>
+        </li>
+
+        <li><a href="#saberes">Saberes tradicionales</a></li>
+        <li><a href="#importancia">Importancia cultural</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#fuentes">Fuentes</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </aside>
+
+  <main class="contenido-principal">
+
+    <section class="hero" id="inicio">
+      <div class="hero-contenido">
+        <span class="etiqueta">Patrimonio cultural mazahua</span>
+        <h2>La sabiduría de la naturaleza en nuestras raíces</h2>
+        <p>Catálogo informativo de plantas medicinales y saberes tradicionales de San Felipe del Progreso y comunidades cercanas.</p>
+        <a class="boton" href="#catalogo">Explorar catálogo</a>
+      </div>
+    </section>
+
+
+    <section class="seccion saberes" id="saberes">
+      <div class="seccion-titulo">
+        <span class="subtitulo">Memoria y tradición</span>
+        <h2>Saberes tradicionales</h2>
+      </div>
+      <div class="saberes-contenido">
+        <div>
+          <h3>Conocimientos transmitidos de generación en generación</h3>
+          <p>Los conocimientos sobre las plantas se conservan en relatos, prácticas y experiencias de las comunidades. Este proyecto reconoce la importancia de documentarlos con respeto y, cuando sea posible, mediante entrevistas autorizadas a personas conocedoras.</p>
+        </div>
+        <blockquote>“Conservar nuestras plantas es también conservar una parte de nuestra historia.”</blockquote>
+      </div>
+    </section>
+
+    <section class="seccion" id="proyecto">
+      <div class="seccion-titulo">
+        <h2>Raíces que nos unen</h2>
+      </div>
+      <p class="texto-centro">
+        Este catálogo busca recopilar y difundir conocimientos tradicionales relacionados con las plantas de la región mazahua, reconociendo su valor cultural y promoviendo la conservación de la biodiversidad.
+      </p>
+    </section>
+
+    <section class="seccion catalogo" id="catalogo">
+
+      <div class="seccion-titulo">
+        <span class="subtitulo">Explora la naturaleza</span>
+        <h2>Catálogo de plantas</h2>
+      </div>
+
+      <div class="controles">
+        <input type="search" id="buscador" placeholder="Buscar por nombre..." aria-label="Buscar plantas">
+        <select id="filtro">
+          <option value="todas">Todas las categorías</option>
+          <option value="aromaticas">Aromáticas</option>
+          <option value="tradicionales">Tradicionales</option>
+        </select>
+      </div>
+
+      <div class="tarjetas" id="tarjetas">
+
+        <!-- PLANTA 1: ÁRNICA -->
+        <article class="planta" data-nombre="árnica mexicana heterotheca inuloides" data-categoria="tradicionales">
+          <div class="planta-imagen">
+            <img src="arnica.jpeg" width: 100%; height: 300px;>
+          </div>
+          <div class="planta-contenido">
+            <span class="categoria">Tradicionales</span>
+            <h3>Árnica</h3>
+            <p class="nombre-cientifico"><em>Heterotheca inuloides</em></p>
+            <p>Herbácea de tallos erectos, hojas lanceoladas algo ásperas y flores amarillas semejantes a margaritas.</p>
+            <details>
+              <summary>Ver ficha informativa</summary>
+              <div class="ficha">
+                <p><strong>Nombre común:</strong> Árnica </p>
+                  <button type="button" onclick="document.getElementById('audio-arnika').play()" style="background: none; border: none; cursor: pointer; font-size: 1.1em;" title="Escuchar pronunciación">
+    🔊
+  </button>
+  <audio id="audio-arnika" src="arnika.aac"></audio>
+                  <span><strong>Nombre mazahua:</strong> Arnika</span></p>
+                <p><strong>Nombre científico:</strong> <em>Heterotheca inuloides</em></p>
+                <p><strong>Características:</strong> Herbácea de tallos erectos, hojas lanceoladas algo ásperas y flores amarillas semejantes a margaritas.</p>
+                <p class="advertencia"><strong>Nota de seguridad:</strong> Tópico tradicional; no es recomendación médica.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- PLANTA 2: GORDOLOBO -->
+        <article class="planta" data-nombre="gordolobo gnaphalium spp. (grupo de especies)" data-categoria="tradicionales">
+          <div class="planta-imagen">
+            <img src="gordolobo.jpeg">
+          </div>
+          <div class="planta-contenido">
+            <span class="categoria">Tradicionales</span>
+            <h3>Gordolobo</h3>
+            <p class="nombre-cientifico"><em>Gnaphalium spp. (grupo de especies)</em></p>
+            <p>Hierbas de hojas suaves, a menudo grisáceas o lanosas; las especies llamadas gordolobo pueden variar.</p>
+            <details>
+              <summary>Ver ficha informativa</summary>
+              <div class="ficha">
+                <p><strong>Nombre común:</strong> Gordolobo</p>
+                <p><strong>Nombre mazahua:</strong> Ndujmi-dyo'o</p>
+                <button type="button" onclick="document.getElementById('audio-gordo').play()" style="background: none; border: none; cursor: pointer; font-size: 1.1em;" title="Escuchar pronunciación">
+    🔊
+  </button>
+  <audio id="audio-gordo" src="gordomaza.aac"></audio>
+                <p><strong>Nombre científico:</strong> <em>Gnaphalium spp. (grupo de especies)</em></p>
+                <p><strong>Características:</strong> Hierbas de hojas suaves, a menudo grisáceas o lanosas; las especies llamadas gordolobo pueden variar.</p>
+                <p class="advertencia"><strong>Nota de seguridad:</strong> Identificar la especie local antes de atribuirle nombre científico.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- PLANTA 3: PESHTÓ -->
+        <article class="planta" data-nombre="peshtó / peishtón brickellia veronicifolia" data-categoria="aromaticas">
+          <div class="planta-imagen">
+            <img src="peshto.jpeg">
+          </div>
+          <div class="planta-contenido">
+            <span class="categoria">Aromaticas</span>
+            <h3>Peshtó / Peishtón</h3>
+            <p class="nombre-cientifico"><em>Brickellia veronicifolia</em></p>
+            <p>Planta nativa de México; puede presentarse como hierba o arbusto aromático, con pequeñas cabezuelas florales.</p>
+            <details>
+              <summary>Ver ficha informativa</summary>
+              <div class="ficha">
+                <p><strong>Nombre común:</strong> Peshtó o Peishtón</p>
+                <p><strong>Nombre mazahua:</strong> </p>
+                <button type="button" onclick="document.getElementById('audio-phestomaza').play()" style="background: none; border: none; cursor: pointer; font-size: 1.1em;" title="Escuchar pronunciación">
+    🔊
+  </button>
+  <audio id="audio-peshtomaza" src="phestomaza.aac"></audio>
+                <p><strong>Nombre científico:</strong> <em>Brickellia veronicifolia</em></p>
+                <p><strong>Características:</strong> Planta nativa de México; puede presentarse como hierba o arbusto aromático, con pequeñas cabezuelas florales.</p>
+                <p><strong>Usos tradicionales documentados:</strong> En la región se reporta el nombre peshtó/peishtón; el uso digestivo que compartiste debe registrarse como testimonio local y verificarse con fuente comunitaria.</p>
+                <p class="advertencia"><strong>Nota de seguridad:</strong> eFloraMex documenta nombres comunes relacionados y su presencia en Estado de México.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- PLANTA 4: ESTAFIATE -->
+        <article class="planta" data-nombre="estafiate / estañate artemisia ludoviciana" data-categoria="aromaticas">
+          <div class="planta-imagen">
+            <img src="estafiante.jpeg">
+          </div>
+          <div class="planta-contenido">
+            <span class="categoria">Aromaticas</span>
+            <h3>Estafiate / estañate</h3>
+            <p class="nombre-cientifico"><em>Artemisia ludoviciana</em></p>
+            <p>Hierba aromática con hojas estrechas, a menudo blanquecinas o plateadas por el vello; pertenece a la familia Asteraceae.</p>
+            <details>
+              <summary>Ver ficha informativa</summary>
+              <div class="ficha">
+                <p><strong>Nombre común:</strong> Estafiate / estañate</p>
+                <p><strong>Nombre mazahua:</strong> Mipji</p>
+                <button type="button" onclick="document.getElementById('audio-estafiate').play()" style="background: none; border: none; cursor: pointer; font-size: 1.1em;" title="Escuchar pronunciación">
+    🔊
+  </button>
+  <audio id="audio-estafiate" src="estafiatemaza.aac"></audio>
+                <p><strong>Nombre científico:</strong> <em>Artemisia ludoviciana</em></p>
+                <p><strong>Características:</strong> Hierba aromática con hojas estrechas, a menudo blanquecinas o plateadas por el vello; pertenece a la familia Asteraceae.</p>
+                <p class="advertencia"><strong>Nota de seguridad:</strong> El nombre puede incluir subespecies; verificar la planta local.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- PLANTA 5: CEDRÓN -->
+        <article class="planta" data-nombre="cedrón aloysia citrodora (sin. aloysia triphylla)" data-categoria="aromaticas">
+          <div class="planta-imagen">
+            <img src="cedron.jpeg">
+          </div>
+          <div class="planta-contenido">
+            <span class="categoria">Aromaticas</span>
+            <h3>Cedrón</h3>
+            <p class="nombre-cientifico"><em>Aloysia citrodora (sin. Aloysia triphylla)</em></p>
+            <p>Arbusto aromático con hojas lanceoladas, generalmente agrupadas de tres, que desprenden olor a limón al frotarlas.</p>
+            <details>
+              <summary>Ver ficha informativa</summary>
+              <div class="ficha">
+                <p><strong>Nombre común:</strong> Cedrón</p>
+                <p><strong>Nombre mazahua:</strong> Sedro</p>
+                <button type="button" onclick="document.getElementById('audio-cedro').play()" style="background: none; border: none; cursor: pointer; font-size: 1.1em;" title="Escuchar pronunciación">
+    🔊
+  </button>
+  <audio id="audio-cedro" src="cedromaza.aac"></audio>
+                <p><strong>Nombre científico:</strong> <em>Aloysia citrodora (sin. Aloysia triphylla)</em></p>
+                <p><strong>Características:</strong> Arbusto aromático con hojas lanceoladas, generalmente agrupadas de tres, que desprenden olor a limón al frotarlas.</p>
+                <p class="advertencia"><strong>Nota de seguridad:</strong> Es originario de Sudamérica y se cultiva en México.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- PLANTA 6: RUDA -->
+        <article class="planta" data-nombre="ruda ruta chalepensis" data-categoria="tradicionales">
+          <div class="planta-imagen">
+            <img src="ruda.jpeg">
+          </div>
+          <div class="planta-contenido">
+            <span class="categoria">Tradicionales</span>
+            <h3>Ruda</h3>
+            <p class="nombre-cientifico"><em>Ruta chalepensis</em></p>
+            <p>Hierba o subarbusto aromático con hojas divididas y pequeñas flores amarillas.</p>
+            <details>
+              <summary>Ver ficha informativa</summary>
+              <div class="ficha">
+                <p><strong>Nombre común:</strong> Ruda</p>
+                <p><strong>Nombre mazahua:</strong> Lota</p>
+                <button type="button" onclick="document.getElementById('audio-ruda').play()" style="background: none; border: none; cursor: pointer; font-size: 1.1em;" title="Escuchar pronunciación">
+    🔊
+  </button>
+  <audio id="audio-ruda" src="rudamaza.aac"></audio>
+                <p><strong>Nombre científico:</strong> <em>Ruta chalepensis</em></p>
+                <p><strong>Características:</strong> Hierba o subarbusto aromático con hojas divididas y pequeñas flores amarillas.</p>
+                <p class="advertencia"><strong>Nota:</strong> Uso cultural, no recomendación de consumo.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- PLANTA 7: BORRAJA -->
+        <article class="planta" data-nombre="borraja borago officinalis" data-categoria="tradicionales">
+          <div class="planta-imagen">
+            <img src="borraja.jpeg">
+          </div>
+          <div class="planta-contenido">
+            <span class="categoria">Tradicionales</span>
+            <h3>Lengua de Vaca</h3>
+            <p class="nombre-cientifico"><em>Borago officinalis</em></p>
+            <p>Hierba con hojas grandes y ásperas, tallos y hojas con pelos, y flores estrelladas azuladas.</p>
+            <details>
+              <summary>Ver ficha informativa</summary>
+              <div class="ficha">
+                <p><strong>Nombre común:</strong> Borraja</p>
+                <p><strong>Nombre mazahua:</strong> Jñaa kja baja</p>
+                <button type="button" onclick="document.getElementById('audio_borraja').play()" style="background: none; border: none; cursor: pointer; font-size: 1.1em;" title="Escuchar pronunciación">
+    🔊
+  </button>
+  <audio id="audio-vaca" src="vacamaza.aac"></audio>
+                <p><strong>Nombre científico:</strong> <em>Borago officinalis</em></p>
+                <p><strong>Características:</strong> Hierba con hojas grandes y ásperas, tallos y hojas con pelos, y flores estrelladas azuladas.</p>
+                <p class="advertencia"><strong>Nota de seguridad:</strong> Confirmar la especie y consultar fuentes de seguridad antes de documentar usos.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- PLANTA 8: MANZANILLA -->
+        <article class="planta" data-nombre="manzanilla matricaria chamomilla (sin. matricaria recutita)" data-categoria="tradicionales">
+          <div class="planta-imagen">
+            <img src="manzilla.jpeg">
+          </div>
+          <div class="planta-contenido">
+            <span class="categoria">Tradicionales</span>
+            <h3>Manzanilla</h3>
+            <p class="nombre-cientifico"><em>Matricaria chamomilla (sin. Matricaria recutita)</em></p>
+            <p>Hierba aromática con hojas muy divididas y capítulos florales con centro amarillo y pétalos blancos.</p>
+            <details>
+              <summary>Ver ficha informativa</summary>
+              <div class="ficha">
+                <p><strong>Nombre común:</strong> Manzanilla</p>
+                <p><strong>Nombre mazahua:</strong> Mansania</p>
+                <button type="button" onclick="document.getElementById('audio-manzanilla').play()" style="background: none; border: none; cursor: pointer; font-size: 1.1em;" title="Escuchar pronunciación">
+    🔊
+  </button>
+  <audio id="audio-manzanilla" src="manzanillamaza.aac"></audio>
+                <p><strong>Nombre científico:</strong> <em>Matricaria chamomilla (sin. Matricaria recutita)</em></p>
+                <p><strong>Características:</strong> Hierba aromática con hojas muy divididas y capítulos florales con centro amarillo y pétalos blancos.</p>
+                <p class="advertencia"><strong>Nota de seguridad:</strong> Puede causar alergia en personas sensibles a plantas de la familia Asteraceae.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- PLANTA 9: HIERBABUENA -->
+        <article class="planta" data-nombre="hierbabuena mentha spicata" data-categoria="aromaticas">
+          <div class="planta-imagen">
+            <img src="hierbabuena.jpeg">
+          </div>
+          <div class="planta-contenido">
+            <span class="categoria">Aromaticas</span>
+            <h3>Hierbabuena</h3>
+            <p class="nombre-cientifico"><em>Mentha spicata</em></p>
+            <p>Hierba aromática con tallos cuadrados, hojas verdes opuestas, dentadas y olor mentolado.</p>
+            <details>
+              <summary>Ver ficha informativa</summary>
+              <div class="ficha">
+                <p><strong>Nombre común:</strong> Hierbabuena</p>
+                <p><strong>Nombre mazahua:</strong> Xit´sana</p>
+                <button type="button" onclick="document.getElementById('audio-hierbabuena').play()" style="background: none; border: none; cursor: pointer; font-size: 1.1em;" title="Escuchar pronunciación">
+    🔊
+  </button>
+  <audio id="audio-buena" src="hierbabmaza.aac"></audio>
+                <p><strong>Nombre científico:</strong> <em>Mentha spicata</em></p>
+                <p><strong>Características:</strong> Hierba aromática con tallos cuadrados, hojas verdes opuestas, dentadas y olor mentolado.</p>
+                <p class="advertencia"><strong>Nota de seguridad:</strong> Identificarla correctamente: no confundir con otras mentas.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- PLANTA 10: AJENJO -->
+        <article class="planta" data-nombre="ajenjo artemisia absinthium" data-categoria="aromaticas">
+          <div class="planta-imagen">
+            <img src="ajenjo.jpeg">
+          </div>
+          <div class="planta-contenido">
+            <span class="categoria">Aromaticas</span>
+            <h3>Ajenjo</h3>
+            <p class="nombre-cientifico"><em>Artemisia absinthium</em></p>
+            <p>Hierba perenne aromática y muy amarga, con hojas profundamente divididas, gris verdosas y flores pequeñas.</p>
+            <details>
+              <summary>Ver ficha informativa</summary>
+              <div class="ficha">
+                <p><strong>Nombre común:</strong> Ajenjo</p>
+                <p><strong>Nombre mazahua:</strong> Jenjo</p>
+                <button type="button" onclick="document.getElementById('audio-ajenjo').play()" style="background: none; border: none; cursor: pointer; font-size: 1.1em;" title="Escuchar pronunciación">
+    🔊
+  </button>
+  <audio id="audio-ajenjo" src="ajenjomaza.aac"></audio>
+                <p><strong>Nombre científico:</strong> <em>Artemisia absinthium</em></p>
+                <p><strong>Características:</strong> Hierba perenne aromática y muy amarga, con hojas profundamente divididas, gris verdosas y flores pequeñas.</p>
+                <p class="advertencia"><strong>Nota de seguridad:</strong> Evitar uso durante embarazo y sin orientación profesional.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- PLANTA 11: EPAZOTE DE PERRO -->
+        <article class="planta" data-nombre="epazote de perro dysphania graveolens (nombre proporcionado; requiere cotejo botánico)" data-categoria="tradicionales">
+          <div class="planta-imagen">
+            <img src="epazote.jpeg">
+          </div>
+          <div class="planta-contenido">
+            <span class="categoria">Tradicionales</span>
+            <h3>Epazote</h3>
+            <p class="nombre-cientifico"><em>Dysphania graveolens (nombre proporcionado; requiere cotejo botánico)</em></p>
+            <p>Hierba silvestre aromática de la familia Amaranthaceae; la identificación requiere comparar ejemplares, porque el nombre común se aplica a varias especies.</p>
+            <details>
+              <summary>Ver ficha informativa</summary>
+              <div class="ficha">
+                <p><strong>Nombre común:</strong> Epazote de perro</p>
+                <p><strong>Nombre mazahua:</strong>Pjiño kja dyo´o</p>
+                <button type="button" onclick="document.getElementById('audio-epazote').play()" style="background: none; border: none; cursor: pointer; font-size: 1.1em;" title="Escuchar pronunciación">
+    🔊
+  </button>
+  <audio id="audio-epazote" src="epazotemaza.aac"></audio>
+                <p><strong>Nombre científico:</strong> <em>Dysphania graveolens (nombre proporcionado; requiere cotejo botánico)</em></p>
+                <p><strong>Características:</strong> Hierba silvestre aromática de la familia Amaranthaceae; la identificación requiere comparar ejemplares, porque el nombre común se aplica a varias especies.</p>
+                <p class="advertencia"><strong>Nota de seguridad:</strong> Kew registra que el nombre común epazote de perro también puede corresponder a Dysphania incisa; confirmar antes de publicar.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+        <!-- PLANTA 12: PIRUL -->
+        <article class="planta" data-nombre="pirul schinus molle" data-categoria="tradicionales">
+          <div class="planta-imagen">
+            <img src="pirul.jpeg">
+          </div>
+          <div class="planta-contenido">
+            <span class="categoria">Tradicionales</span>
+            <h3>Pirul</h3>
+            <p class="nombre-cientifico"><em>Schinus molle</em></p>
+            <p>Árbol perenne de ramas colgantes, hojas compuestas aromáticas y frutos pequeños rosados o rojizos.</p>
+            <details>
+              <summary>Ver ficha informativa</summary>
+              <div class="ficha">
+                <p><strong>Nombre común:</strong> Pirul</p>
+                <p><strong>Nombre mazahua:</strong> Piru</p>
+                <button type="button" onclick="document.getElementById('audio-pirul').play()" style="background: none; border: none; cursor: pointer; font-size: 1.1em;" title="Escuchar pronunciación">
+    🔊
+  </button>
+  <audio id="audio-pirul" src="pirumaza.aac"></audio>
+                <p><strong>Nombre científico:</strong> <em>Schinus molle</em></p>
+                <p><strong>Características:</strong> Árbol perenne de ramas colgantes, hojas compuestas aromáticas y frutos pequeños rosados o rojizos.</p>
+                <p class="advertencia"><strong>Nota de seguridad:</strong> Originario de Sudamérica y naturalizado en México.</p>
+              </div>
+            </details>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- FICHA: COMPARATIVA RÁPIDA -->
+<details class="ficha ficha-comparativa">
+    <summary>Comparativa rápida</summary>
+
+    <div class="comparativa-contenido">
+        <h3>Cuadro comparativo de plantas medicinales</h3>
+
+        <p>
+            Conoce los nombres en español, mazahua e inglés,
+            así como algunos de los usos tradicionales de
+            las plantas medicinales de nuestra comunidad.
+        </p>
+
+        <div class="tabla-scroll">
+            <table class="tabla-comparativa">
+                <thead>
+                    <tr>
+                        <th>N.</th>
+                        <th>Español</th>
+                        <th>Mazahua</th>
+                        <th>Inglés</th>
+                        <th>Uso tradicional principal</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Árnica</td>
+                        <td>Arnika</td>
+                        <td>Mexican arnica</td>
+                        <td>Golpes, moretones y molestias musculares.</td>
+                    </tr>
+
+                    <tr>
+                        <td>2</td>
+                        <td>Gordolobo</td>
+                        <td>Ndujmi-dyo'o</td>
+                        <td>Common mullein</td>
+                        <td>Tos y molestias respiratorias.</td>
+                    </tr>
+
+                    <tr>
+                        <td>3</td>
+                        <td>Peshtó</td>
+                        <td>Por confirmar</td>
+                        <td>Por confirmar</td>
+                        <td>Uso tradicional local por documentar.</td>
+                    </tr>
+
+                    <tr>
+                        <td>4</td>
+                        <td>Estafiate</td>
+                        <td>Mimji</td>
+                        <td>Mexican wormwood</td>
+                        <td>Dolor de estómago y cólicos.</td>
+                    </tr>
+
+                    <tr>
+                        <td>5</td>
+                        <td>Cedrón</td>
+                        <td>Sedro</td>
+                        <td>Lemon verbena</td>
+                        <td>Malestares digestivos.</td>
+                    </tr>
+
+                    <tr>
+                        <td>6</td>
+                        <td>Ruda</td>
+                        <td>Lota</td>
+                        <td>Rue</td>
+                        <td>Malestares estomacales y cólicos.</td>
+                    </tr>
+
+                    <tr>
+                        <td>7</td>
+                        <td>Lengua de vaca</td>
+                        <td>Jñaa kja baja</td>
+                        <td>Dock</td>
+                        <td>Uso tradicional variable según la especie y la comunidad.</td>
+                    </tr>
+
+                    <tr>
+                        <td>8</td>
+                        <td>Manzanilla</td>
+                        <td>Manzania</td>
+                        <td>Chamomile</td>
+                        <td>Dolor de estómago y cólicos.</td>
+                    </tr>
+
+                    <tr>
+                        <td>9</td>
+                        <td>Hierbabuena</td>
+                        <td>Xit´sana</td>
+                        <td>Spearmint</td>
+                        <td>Indigestión y malestares estomacales.</td>
+                    </tr>
+
+                    <tr>
+                        <td>10</td>
+                        <td>Ajenjo</td>
+                        <td>Jenjo</td>
+                        <td>Wormwood</td>
+                        <td>Malestares digestivos, según la tradición.</td>
+                    </tr>
+
+                    <tr>
+                        <td>11</td>
+                        <td>Epazote</td>
+                        <td>Pjiño kja dyo´o</td>
+                        <td>Mexican tea</td>
+                        <td>Malestares digestivos y uso tradicional contra parásitos.</td>
+                    </tr>
+
+                    <tr>
+                        <td>12</td>
+                        <td>Pirul</td>
+                        <td>Piru</td>
+                        <td>Peruvian pepper tree</td>
+                        <td>Dolores musculares y prácticas tradicionales de limpia.</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p class="nota-comparativa">
+            Nota: Los usos mencionados corresponden a prácticas
+            tradicionales y no sustituyen la atención médica.
+            Los nombres mazahuas pueden variar entre comunidades.
+        </p>
+    </div>
+</details>
+
+      <p id="sin-resultados" class="sin-resultados">No se encontraron plantas.</p>
+
+      <p class="nota">
+        Este catálogo describe usos tradicionales con fines culturales e informativos; no constituye recomendación médica. No se deben ingerir ni preparar remedios basándose únicamente en esta página. Las plantas y sus nombres deben identificarse y verificarse localmente.
+      </p>
+
+    </section>
+
+    <section class="seccion importancia" id="importancia">
+      <div class="seccion-titulo">
+        <span class="subtitulo">Nuestra identidad</span>
+        <h2>Importancia cultural</h2>
+      </div>
+      <div class="importancia-grid">
+        <div>
+          <span>🌱</span>
+          <h3>Preservación</h3>
+          <p>Conservar conocimientos tradicionales.</p>
+        </div>
+        <div>
+          <span>🤝</span>
+          <h3>Identidad</h3>
+          <p>Valorar la cultura y las tradiciones mazahuas.</p>
+        </div>
+        <div>
+          <span>🌳</span>
+          <h3>Naturaleza</h3>
+          <p>Promover el cuidado del entorno.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion galeria" id="galeria">
+      <div class="seccion-titulo">
+        <span class="subtitulo">La naturaleza en imágenes</span>
+        <h2>Galería</h2>
+        <p>fotografías propias o autorizadas de cada planta y de la comunidad.</p>
+      </div>
+      <div class="galeria-grid">
+       <img src="arnica1.jpg" alt="Árnica" class="imagen-ajustada">
+       <img src="arnica2.jpg" alt="Árnica" class="imagen-ajustada">
+       <img src="gordolo1.webp" alt="Gordolobo" class="imagen-ajustada">
+       <img src="peshto.jpeg" alt="Phestón" class="imagen-ajustada">
+       <img src="estafiante.jpeg" alt="Estafiate" class="imagen-ajustada">
+       <img src="cedron.jpeg" alt="Cedrón" class="imagen-ajustada">
+       <img src="ruda1.jpg" alt="Ruda" class="imagen-ajustada">
+       <img src="ruda2.jpg" alt="Ruda" class="imagen-ajustada">
+       <img src="lenguadevaca1.jpg" alt="lengua de vaca" class="imagen-ajustada">
+       <img src="lenguadevaca2.jpg" alt="Vaca" class="imagen-ajustada">
+       <img src="manzanilla1.jpg" alt="Manzanilla" class="imagen-ajustada">
+       <img src="manzanilla2.jpg" alt="Manzania" class="imagen-ajustada">
+       <img src="hierbabuena.jpeg" alt="Hierbabuena" class="imagen-ajustada">
+       <img src="ajenjo.jpeg" alt="Ajenjo" class="imagen-ajustada">
+       <img src="epazote1.jpg" alt="epazote" class="imagen-ajustada">
+       <img src="pirul.jpg" alt="Pirul" class="imagen-ajustada">
+        <img src="gordolobo2.webp" alt="Gordolobo" class="imagen-ajustada">
+        <img src="pirul.jpg" alt="Pirul" class="imagen-ajustada">
+      </div>
+    </section>
+
+
+<section class="seccion comentarios" id="comentarios">
+    <h2>Comentarios</h2>
+
+    <p>
+        Tu opinión es importante para nosotros.
+        Comparte tus comentarios de manera anónima
+        sobre este catálogo de herbolaria mazahua.
+    </p>
+
+    <div class="comentarios-contenedor">
+        <iframe
+            src="https://docs.google.com/forms/d/e/1FAIpQLScX-QtSPIuqaPfE2Gy4HyyPoGX0o3N2TtfykJ-vYlx3iH_6Ag/viewform?usp=publish-editor"
+            width="100%"
+            height="600"
+            frameborder="0"
+            marginheight="0"
+            marginwidth="0">
+            Cargando formulario...
+        </iframe>
+    </div>
+
+    <p class="aviso-comentarios">
+        No escribas tu nombre ni información personal.
+    </p>
+</section>
+
+
+    <section class="seccion fuentes" id="fuentes">
+      <div class="seccion-titulo">
+        <h2>Bibliografías</h2>
+      </div>
+      <ul class="lista-fuentes">
+        <li><a href="https://efloramex.ib.unam.mx/cdm_dataportal/taxon/18ecbc6f-636c-40f7-99eb-bbcd80bf5056" target="_blank" rel="noopener">eFloraMex, UNAM — Brickellia veronicifolia</a></li>
+        <li><a href="https://datosabiertos.unam.mx/IBUNAM:MEXU:279170" target="_blank" rel="noopener">Herbario Nacional de México, UNAM — Artemisia ludoviciana</a></li>
+        <li><a href="https://tesiunamdocumentos.dgb.unam.mx/ptd2025/abr_jun/0868900/0868900_A17.pdf" target="_blank" rel="noopener">UNAM — Heterotheca inuloides (árnica)</a></li>
+        <li><a href="https://www.zaragoza.unam.mx/plantas-medicinales-fesz/pirul/" target="_blank" rel="noopener">FES Zaragoza, UNAM — Pirul</a></li>
+        <li><a href="https://www.gob.mx/inifap/articulos/plantas-medicinales-tradicion-ancestral?idiom=es" target="_blank" rel="noopener">INIFAP — Plantas medicinales, tradición ancestral</a></li>
+        <li><a href="https://www.ssaver.gob.mx/salud-publica/wp-content/uploads/sites/42/2024/10/Guia-de-plantas-2024-2910_compressed-1.pdf" target="_blank" rel="noopener">Secretaría de Salud de Veracruz — Guía de plantas medicinales</a></li>
+        <li><a href="https://mpns.science.kew.org/mpns-portal/drugDetail?drugName=epazote+de+perro" target="_blank" rel="noopener">Kew — Medicinal Plant Names Services: epazote de perro</a></li>
+        <li><a href="https://tesiunamdocumentos.dgb.unam.mx/ptd2013/julio/0697133/0697133.pdf" target="_blank" rel="noopener">UNAM — Estudio botánico de Aloysia citrodora / cedrón</a></li>
+      </ul>
+    </section>
+
+    <section class="seccion contacto" id="contacto">
+      <div class="seccion-titulo">
+        <h2>Contacto</h2>
+      </div>
+      <a href="https://www.facebook.com/share/1CCmgaJyyA/ " target="_blank" rel="noopener noreferrer"> CECYTEM SAN FELIPE DEL PROGRESO
+</a>
+      <p class="texto-centro">Catálogo Digital de Herbolaria Mazahua · San Felipe del Progreso, Estado de México.</p>
+    </section>
+
+    <footer class="footer">
+      <h2>Herbolaria Mazahua</h2>
+      <p>Preservando nuestras raíces y saberes tradicionales.</p>
+      <small>© 2026 Catálogo Digital de Herbolaria Mazahua</small>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+// Buscador y filtros del catálogo: trabajan sobre las 12 fichas existentes.
+const buscador = document.getElementById("buscador");
+const filtro = document.getElementById("filtro");
+const plantas = Array.from(document.querySelectorAll("#tarjetas .planta"));
+const sinResultados = document.getElementById("sin-resultados");
+
+function filtrarPlantas() {
+  const texto = buscador.value.trim().toLocaleLowerCase("es");
+  const categoria = filtro.value;
+  let visibles = 0;
+
+  plantas.forEach(planta => {
+    const coincideTexto = (planta.dataset.nombre + " " + planta.innerText)
+      .toLocaleLowerCase("es").includes(texto);
+
+    const coincideCategoria = categoria === "todas" ||
+      planta.dataset.categoria === categoria;
+
+    const mostrar = coincideTexto && coincideCategoria;
+    planta.hidden = !mostrar;
+
+    if (mostrar) visibles++;
+  });
+
+  sinResultados.hidden = visibles !== 0;
+}
+
+buscador.addEventListener("input", filtrarPlantas);
+filtro.addEventListener("change", filtrarPlantas);
+
+document.querySelectorAll("[data-categoria]").forEach(enlace => {
+  enlace.addEventListener("click", () => {
+    filtro.value = enlace.dataset.categoria;
+    filtrarPlantas();
+  });
+});
+</script>
+
+</body>
+</html>
